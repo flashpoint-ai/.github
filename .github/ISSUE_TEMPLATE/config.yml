@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Flashpoint docs
+    url: https://docs.flashpoint.ai
+    about: Setup, sign-in, tools and pricing for the Flashpoint MCP.
+  - name: Using the Flashpoint MCP
+    url: https://github.com/flashpoint-ai/mcp-examples/blob/main/docs/MCP.md
+    about: A short guide to connecting, paying per call and picking an example app.

@@ -1,0 +1,46 @@
+name: Bug report
+description: Something is broken or gives the wrong result
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please don't paste API keys, wallet private keys or personal data. For a security problem, email developers@flashpoint.ai instead of opening an issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include what you expected instead, and any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it again
+      placeholder: |
+        1. Open the app
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Demo or live mode?
+      description: The example apps start in demo mode, with made-up data.
+      options:
+        - Demo mode
+        - Live mode
+        - Not sure
+        - Doesn't apply
+  - type: input
+    id: setup
+    attributes:
+      label: Your setup
+      description: Where it was running, plus browser or Node.js version if you know it.
+      placeholder: "Example: on my computer, Node 22, Chrome"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Logs or screenshots
+      description: Check for keys and personal data before you paste.
